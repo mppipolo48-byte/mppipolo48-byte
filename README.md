@@ -1,16 +1,14 @@
 ## Hi there 👋
 
-<!--
-**mppipolo48-byte/mppipolo48-byte** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Me chamo Marcia Pipolo, sou programadora Front End atualmente estou e aprendendo criando projetos com:
 
-Here are some ideas to get you started:
+- <img src="https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white" alt="html-logo"/>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- <img src="https://img.shields.io/badge/css-%23663399.svg?style=for-the-badge&logo=css&logoColor=white" alt="css-logo"/>
+
+Estou iniciando meu aprendizado e projetos com JavaScript e React.
+
+
+
+
+
