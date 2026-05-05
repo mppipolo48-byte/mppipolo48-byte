@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-Me chamo Marcia Pipolo, sou programadora Front End atualmente estou e aprendendo criando projetos com:
+Me chamo Marcia Pipolo, sou programadora Front End atualmente estou e aprendendo e criando projetos com:
 
 - <img src="https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white" alt="html-logo"/>
 
